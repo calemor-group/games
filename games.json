@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Little Satellites",
+   "note": "Little Satellites a79801e",
+   "commit": "a79801e",
+   "published": "2026-12-13T17:57Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Tall phones: no empty band above the board (painting taller); crate lock seals instead of Lv tags; zh privacy wording",
@@ -20,13 +27,6 @@
    "note": "Privacy page from the shared template (support@calemor.co.uk)",
    "commit": "4c4eceb",
    "published": "2026-12-13T17:26Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Little Satellites",
-   "note": "Little Satellites d7e6f88",
-   "commit": "d7e6f88",
-   "published": "2026-12-13T17:24Z"
   },
   {
    "slug": "garden",
