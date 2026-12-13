@@ -3,9 +3,9 @@
   {
    "slug": "garden",
    "title": "Little Garden",
-   "note": "Onboarding rework: guide = picture + few words per step, How to play = picture rows; every tap target 44 pt on a 390 phone (LG-19); Developer > Start as a new player (LG-20). Retest: first-day guide as a new player, How to play, Village buttons.",
-   "commit": "cb102a5",
-   "published": "2026-12-13T13:53Z"
+   "note": "LG-21 one-idea Requests tip with picture; LG-22 no lone last word; LG-23 bigger close X; LG-24 bigger How to play pictures. Retest: first sale tip, guide lines, How to play.",
+   "commit": "2fb7248",
+   "published": "2026-12-13T14:33Z"
   },
   {
    "slug": "tilt",
