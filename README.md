@@ -22,3 +22,10 @@ bash /tmp/calemor-publish.sh <slug> <build_dir> "<Title>" "<what changed / what 
 ## Slugs in use
 
 Check https://calemor-group.github.io/games/games.json before picking a new one.
+
+## QA: measuring sizes
+
+Measure every size in CSS px (= iOS pt), never raw screenshot pixels, and write the unit in every size finding.
+Screenshot pixels ÷ devicePixelRatio, or simplest: use the phone frame (`tools/phone.html?u=../<slug>/`) as the ruler.
+Its inner width is 390 CSS px, so size_css = size_in_screenshot × 390 ÷ (frame's inner width in the same screenshot).
+Touch targets: at least 44 pt. Body text: at least 11 pt.
