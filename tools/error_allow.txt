@@ -1,0 +1,3 @@
+# Engine noise every game may print, never a game bug (grep -E, one per line). Add with a reason.
+# Headless Godot shutting down: "ERROR: N RID allocations of type 'X' were leaked at exit." (every game, 2026-12-13)
+were leaked at exit

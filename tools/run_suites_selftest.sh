@@ -13,7 +13,7 @@ cat > qa/suites.txt <<'EOF'
 # a clean list
 setup: GREETING=hello
 good | 10 | ^PASS | echo "$GREETING"; echo PASS
-also_good | 10 | all fine | echo "all fine"
+also_good | 10 | all fine | echo "FAILS: []"; echo "FAILED_TESTS=0"; echo "all fine"
 EOF
 out="$("$HERE/run_suites.sh" qa/suites.txt)"; code=$?
 check "clean list: exit 0" "[ $code -eq 0 ]"
@@ -43,6 +43,25 @@ check "the hang says hung" "echo \"\$out\" | grep -q 'FAIL hang.*hung'"
 
 out="$("$HERE/run_suites.sh" qa/suites.txt good)"; code=$?
 check "only 'good' chosen: ALL PASS (1 suites)" "[ $code -eq 0 ] && echo \"\$out\" | tail -1 | grep -qx 'ALL PASS (1 suites)'"
+
+cat > qa/suites.txt <<'EOF'
+noisy | 10 | ^PASS | echo "ERROR: Error calling deferred method: 'x::_fit_card_view'"; echo "ERROR: known engine noise 42"; echo PASS
+EOF
+out="$("$HERE/run_suites.sh" qa/suites.txt)"; code=$?
+check "plain ERROR, default report: still passes" "[ $code -eq 0 ]"
+check "plain ERROR, report: counted (2)" "echo \"\$out\" | grep -q 'note noisy: 2 plain ERROR'"
+out="$(RUN_SUITES_ERRORS=fail "$HERE/run_suites.sh" qa/suites.txt)"; code=$?
+check "plain ERROR, fail mode: fails" "[ $code -eq 1 ] && echo \"\$out\" | grep -q 'FAIL noisy.*plain ERROR'"
+echo 'known engine noise' > qa/error_allow.txt
+out="$(RUN_SUITES_ERRORS=fail "$HERE/run_suites.sh" qa/suites.txt)"; code=$?
+check "allow-list skips noise, the rest still fails (1 line)" "[ $code -eq 1 ] && echo \"\$out\" | grep -q '1 plain ERROR'"
+printf 'noisy | 10 | ^PASS | echo "ERROR: known engine noise"; echo PASS | errors=fail\n' > qa/suites.txt
+out="$("$HERE/run_suites.sh" qa/suites.txt)"; code=$?
+check "per-suite errors=fail with only allowed noise: passes" "[ $code -eq 0 ]"
+printf 'noisy | 10 | ^PASS | echo "ERROR: real"; echo PASS | errors=fail\n' > qa/suites.txt
+"$HERE/run_suites.sh" qa/suites.txt > /dev/null; code=$?
+check "per-suite errors=fail: fails on a real ERROR" "[ $code -eq 1 ]"
+rm -f qa/error_allow.txt
 
 printf 'setup: false\ngood | 10 | ^PASS | echo PASS\n' > qa/suites.txt
 "$HERE/run_suites.sh" qa/suites.txt > /dev/null; code=$?

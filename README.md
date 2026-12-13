@@ -51,8 +51,10 @@ a game's own section (e.g. Sharing; the zh one in written Chinese 書面語, not
 ## Tests: one runner for every game (M-015)
 
 `tools/run_suites.sh qa/suites.txt` runs a game's test suites and passes only if every one does: a suite fails on
-a non-zero exit, a hang (stopped at its timeout), any `SCRIPT ERROR` / `Parse Error` / `FAIL` line, or a missing
-PASS line. Last line: `ALL PASS (n suites)` or `TESTS FAILED: <names>` (exit 1). Logs in `build/test_logs/`.
+a non-zero exit, a hang (stopped at its timeout), any `SCRIPT ERROR` / `Parse Error` line, a line starting with
+the word FAIL (`FAIL x`, `FAIL:`; a summary like `FAILS: []` is fine), or a missing PASS line. Plain engine
+`ERROR:` lines: `RUN_SUITES_ERRORS=report` (default, counted) / `fail` / `off`, or ` | errors=fail` at the end of
+a suite's line; known noise is skipped by `tools/error_allow.txt` (all games) and `qa/error_allow.txt` (one game). Last line: `ALL PASS (n suites)` or `TESTS FAILED: <names>` (exit 1). Logs in `build/test_logs/`.
 Each game lists its suites in `qa/suites.txt` (`name | timeout | PASS pattern | command`, plus `setup:` lines):
 
     setup: source util/lib/common.sh; Q="$(make_qa_copy tests)"
