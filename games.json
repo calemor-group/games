@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Little Satellites",
+   "note": "Little Satellites 15d36a8",
+   "commit": "15d36a8",
+   "published": "2026-12-13T22:02Z"
+  },
+  {
    "slug": "garden",
    "title": "Little Garden",
    "note": "Market tiles + picture unlock card",
    "commit": "484a30c",
    "published": "2026-12-13T19:10Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Little Satellites",
-   "note": "Little Satellites a79801e",
-   "commit": "a79801e",
-   "published": "2026-12-13T17:57Z"
   },
   {
    "slug": "merge",
