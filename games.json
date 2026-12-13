@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Store-look layout: full-screen scene, bigger garden, no empty bands (TG-063)",
+   "commit": "5896d82",
+   "published": "2026-12-13T22:43Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 292d3a2",
@@ -27,13 +34,6 @@
    "note": "Tall phones: no empty band above the board (painting taller); crate lock seals instead of Lv tags; zh privacy wording",
    "commit": "e2f124b",
    "published": "2026-12-13T17:56Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "Privacy page from the shared template (support@calemor.co.uk)",
-   "commit": "4c4eceb",
-   "published": "2026-12-13T17:26Z"
   }
  ]
 }
