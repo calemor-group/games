@@ -1,7 +1,7 @@
 {
  "slug": "garden",
  "title": "Little Garden",
- "note": "Seeding: one tap plants the chosen seed; lists scroll by finger anywhere; market/level cards fixed. Test: planting, every sheet's scrolling, menu, level-up cards.",
- "commit": "5773ed7",
- "published": "2026-12-13T10:02Z"
+ "note": "LG-12 one-tap planting in the guide; LG-13 mouse drag scrolls lists; ♥ ✿ £ now in the font. Retest: first day planting, dragging lists with a mouse.",
+ "commit": "7e89db6",
+ "published": "2026-12-13T11:58Z"
 }
