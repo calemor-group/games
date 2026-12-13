@@ -19,6 +19,12 @@ bash /tmp/calemor-publish.sh <slug> <build_dir> "<Title>" "<what changed / what 
 - Godot: export without threads (GitHub Pages can't send the COOP/COEP headers). Give the files new names each build
   (e.g. `g<commit>.wasm`) so phones don't run an old cached copy.
 
+## Fresh builds and the browser cache
+
+GitHub Pages lets browsers keep a game's `index.html` for about 10 minutes, so right after a publish a browser that
+opened the game recently can still run the OLD build. Test and report with the link `publish.sh` prints:
+`https://games.calemor.co.uk/<slug>/?v=<commit>`. Every report and every message about a new build carries it.
+
 ## Slugs in use
 
 Check https://calemor-group.github.io/games/games.json before picking a new one.
