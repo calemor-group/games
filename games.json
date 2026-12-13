@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
-   "note": "Chinese cards: no line starts with punctuation; My street on tall phones",
-   "commit": "be8c284",
-   "published": "2026-12-13T12:20Z"
+   "note": "Shop buttons 44+ CSS px; Developer > Coins to 0 for the not-enough-coins toast; Chinese line breaks",
+   "commit": "a31d457",
+   "published": "2026-12-13T12:21Z"
   },
   {
    "slug": "garden",
