@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Light Mirrors",
+   "note": "Light Mirrors c95673b",
+   "commit": "c95673b",
+   "published": "2026-12-13T12:07Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Landmark postcard (My street > a coloured landmark > Postcard > Share)",
    "commit": "cfb215b",
    "published": "2026-12-13T12:06Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Light Mirrors",
-   "note": "Level map (menu > Levels): chapters as winding planet trails.",
-   "commit": "ad1de0e",
-   "published": "2026-12-13T12:05Z"
   },
   {
    "slug": "match3-crumble",
