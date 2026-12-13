@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Chinese cards: no line starts with punctuation; My street on tall phones",
+   "commit": "be8c284",
+   "published": "2026-12-13T12:20Z"
+  },
+  {
    "slug": "garden",
    "title": "Little Garden",
    "note": "Save folder fixed (old web saves move over once), LG-17 shorter guide line, LG-18 name card later. Retest: an existing garden still loads; first-day guide.",
@@ -13,13 +20,6 @@
    "note": "QA fixes: 44pt menu rows, level-2 curved arrow, unlit planet shapes, map mouse-drag + backdrops + marker.",
    "commit": "27672bd",
    "published": "2026-12-13T12:10Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Landmark postcard (My street > a coloured landmark > Postcard > Share)",
-   "commit": "cfb215b",
-   "published": "2026-12-13T12:06Z"
   },
   {
    "slug": "match3-crumble",
