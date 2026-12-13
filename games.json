@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "garden",
+   "title": "Little Garden",
+   "note": "Seeding: one tap plants the chosen seed; lists scroll by finger anywhere; market/level cards fixed. Test: planting, every sheet's scrolling, menu, level-up cards.",
+   "commit": "5773ed7",
+   "published": "2026-12-13T10:02Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Light Mirrors",
    "note": "300 levels, 10 chapters; new pieces at 31 glass, 61 half mirror, 91 portals, 121 shadow crystals; How to play is now pictures. Test: menu > Developer: open all levels, then 31/61/91/121 (New-piece card), How to play, readability where colours share a path.",
