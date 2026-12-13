@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Light Mirrors",
+   "note": "Fix for blank 1b62905 (RegEx on the slim web engine). Space theme, daily puzzle, arrow-only level 1.",
+   "commit": "e7add85",
+   "published": "2026-12-13T12:02Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "Build check: never publish a blank page",
@@ -19,13 +26,6 @@
    "title": "Dim Sum Street 點心街",
    "note": "Street shop: My street > Street shop (sunset, night with neon, sign sets)",
    "commit": "f07f92b",
-   "published": "2026-12-13T11:57Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Light Mirrors",
-   "note": "Space re-theme (Codex art), average-player difficulty re-bake, daily puzzle + share, arrow-only level 1, picture new-piece cards, win card low. Test: level 1 with no text, menu > Daily puzzle > Share, 31/61/91/121 new-piece cards, How to play, a chapter 6+ level.",
-   "commit": "1b62905",
    "published": "2026-12-13T11:57Z"
   },
   {
