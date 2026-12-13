@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "Fewer words: teach by doing",
+   "commit": "7dea52f",
+   "published": "2026-12-13T11:36Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Chinese round 1: How to play layout, wording notes",
    "commit": "35280fd",
    "published": "2026-12-13T11:31Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "Own save folder (old saves carried over)",
-   "commit": "05a5ca0",
-   "published": "2026-12-13T11:10Z"
   },
   {
    "slug": "tilt",
