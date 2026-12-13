@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "First five minutes: star fly-in after a win, wider board in portrait, hints under the board, steady panel during restore, readable +30 coins",
+   "commit": "a1bf4c0",
+   "published": "2026-12-13T10:59Z"
+  },
+  {
    "slug": "garden",
    "title": "Little Garden",
    "note": "Seeding: one tap plants the chosen seed; lists scroll by finger anywhere; market/level cards fixed. Test: planting, every sheet's scrolling, menu, level-up cards.",
@@ -13,13 +20,6 @@
    "note": "300 levels, 10 chapters; new pieces at 31 glass, 61 half mirror, 91 portals, 121 shadow crystals; How to play is now pictures. Test: menu > Developer: open all levels, then 31/61/91/121 (New-piece card), How to play, readability where colours share a path.",
    "commit": "5302977",
    "published": "2026-12-13T09:59Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "QA fixes: star glyph, kitchen restore moment, coin feedback, easier levels 1-10, tutorial finger, spare-moves payoff, dimmed dialogs, menu icon",
-   "commit": "d112bce",
-   "published": "2026-12-13T09:57Z"
   },
   {
    "slug": "merge",

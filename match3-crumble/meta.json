@@ -1,7 +1,7 @@
 {
  "slug": "match3-crumble",
  "title": "Crumble Cottage (match-3)",
- "note": "QA fixes: star glyph, kitchen restore moment, coin feedback, easier levels 1-10, tutorial finger, spare-moves payoff, dimmed dialogs, menu icon",
- "commit": "d112bce",
- "published": "2026-12-13T09:57Z"
+ "note": "First five minutes: star fly-in after a win, wider board in portrait, hints under the board, steady panel during restore, readable +30 coins",
+ "commit": "a1bf4c0",
+ "published": "2026-12-13T10:59Z"
 }
