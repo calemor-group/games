@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Tall phones: no empty band above the board (painting taller); crate lock seals instead of Lv tags; zh privacy wording",
+   "commit": "e2f124b",
+   "published": "2026-12-13T17:56Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "Old saves carried over; no lives on web (try ?storepreview)",
@@ -27,13 +34,6 @@
    "note": "Privacy page now uses the shared template (Q23)",
    "commit": "a616a02",
    "published": "2026-12-13T17:23Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "No game change: adds privacy.html (shared template)",
-   "commit": "ed2087e",
-   "published": "2026-12-13T17:22Z"
   }
  ]
 }
