@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Privacy page from the shared template (support@calemor.co.uk)",
+   "commit": "4c4eceb",
+   "published": "2026-12-13T17:26Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "Now built from its own repo (calemor-group/crumble-cottage), privacy page",
@@ -27,13 +34,6 @@
    "note": "No game change: adds privacy.html (shared template)",
    "commit": "ed2087e",
    "published": "2026-12-13T17:22Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "Renamed to Roly Pots (斜斜滾); free tier 1-100 in store builds",
-   "commit": "c60825b",
-   "published": "2026-12-13T17:03Z"
   }
  ]
 }
