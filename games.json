@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "No game change: adds privacy.html (shared template)",
+   "commit": "ed2087e",
+   "published": "2026-12-13T17:22Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "Renamed to Roly Pots (斜斜滾); free tier 1-100 in store builds",
@@ -20,13 +27,6 @@
    "note": "LM-020 daily date fix (header = today's date).",
    "commit": "3fb014f",
    "published": "2026-12-13T13:01Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "My street: painting fades into the paving",
-   "commit": "99dc2ed",
-   "published": "2026-12-13T12:53Z"
   },
   {
    "slug": "match3-crumble",
