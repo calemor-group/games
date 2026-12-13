@@ -3,6 +3,7 @@
 #   publish.sh <slug> <build_dir> "<Title>" ["one-line note: what changed / what to test"]
 # - <slug>: lowercase a-z 0-9 -, one folder per game or variant (e.g. tilt, snowball-army). Only that folder changes.
 # - <build_dir>: a folder holding index.html (e.g. a Godot web export).
+# Before publishing it runs tools/smoke.sh: a build that does not start is refused.
 # Safe to run from several sessions at once: it retries on a push race and rebuilds games.json from */meta.json.
 # Get it anywhere:  gh api repos/calemor-group/games/contents/tools/publish.sh -q .content | base64 -d > /tmp/publish.sh
 set -euo pipefail
@@ -11,6 +12,10 @@ SLUG="${1:-}"; SRC="${2:-}"; TITLE="${3:-}"; NOTE="${4:-}"
 case "$SLUG" in tools|qa) echo "'$SLUG' is reserved"; exit 1;; esac
 [ -f "$SRC/index.html" ] || { echo "No index.html in '$SRC'"; exit 1; }
 SRC="$(cd "$SRC" && pwd)"; TITLE="${TITLE:-$SLUG}"
+# Smoke test first (M-014): the build must start in headless Chrome with no script errors, or nothing is published.
+SMOKE_SH="$(dirname "$0")/smoke.sh"
+[ -f "$SMOKE_SH" ] || { SMOKE_SH="$(mktemp)"; gh api repos/calemor-group/games/contents/tools/smoke.sh -q .content | base64 -d > "$SMOKE_SH"; }
+bash "$SMOKE_SH" "$SRC" || { echo "NOT PUBLISHED: the web build did not start (see above). Fix it, or SMOKE=0 to skip in an emergency."; exit 1; }
 REPO=calemor-group/games
 CACHE="${GAMES_CACHE:-$HOME/.cache/calemor-games}"
 if [ ! -d "$CACHE/.git" ]; then   # sparse clone: root files, every meta.json, and only this game's folder

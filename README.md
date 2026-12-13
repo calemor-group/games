@@ -29,6 +29,15 @@ opened the game recently can still run the OLD build. Test and report with the l
 
 Check https://calemor-group.github.io/games/games.json before picking a new one.
 
+## Smoke test before every publish (M-014)
+
+`tools/publish.sh` first runs `tools/smoke.sh <build_dir>`: it opens the build in headless Chrome on 127.0.0.1 and reads
+the browser console. Any script error (SCRIPT ERROR, Parse Error, "Identifier ... not declared", a missing .pck) means
+**NOT PUBLISHED**. Each game should `print("<GAME> READY")` once its first screen is up (any console line ending in
+" READY" counts, e.g. `PROTOS READY`); without it the publish only warns, so a blank screen can't be told from a slow one.
+`SMOKE=0` skips it in an emergency. Build rules that go with it: font checks live in qa/ scripts, never game scripts;
+nothing that ships to the web may use classes the slim web engine lacks (RegEx, RichTextLabel, PopupMenu, SpinBox, Tree, 3D).
+
 ## QA: measuring sizes
 
 Measure every size in CSS px (= iOS pt), never raw screenshot pixels, and write the unit in every size finding.
