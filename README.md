@@ -46,7 +46,7 @@ fill it per game and ship it as `<build>/privacy.html` (served at `/<slug>/priva
     tools/privacy.sh "Roly Pots" "斜斜滾" --purchases --crazygames > <build_dir>/privacy.html
 
 `--purchases` adds the Apple section, `--crazygames` the CrazyGames-save line, `--extra f.html` / `--extra-zh f.html`
-a game's own section (e.g. Sharing). `--date YYYY-MM-DD` sets "Last updated" (default today).
+a game's own section (e.g. Sharing; the zh one in written Chinese 書面語, not spoken Cantonese). `--date YYYY-MM-DD` sets "Last updated" (default today).
 
 ## QA: measuring sizes
 
