@@ -1,7 +1,7 @@
 {
  "slug": "match3-crumble",
  "title": "Crumble Cottage (match-3)",
- "note": "Fewer words: teach by doing",
- "commit": "7dea52f",
- "published": "2026-12-13T11:36Z"
+ "note": "Build check: never publish a blank page",
+ "commit": "521f3a1",
+ "published": "2026-12-13T12:01Z"
 }

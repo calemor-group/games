@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "Build check: never publish a blank page",
+   "commit": "521f3a1",
+   "published": "2026-12-13T12:01Z"
+  },
+  {
    "slug": "garden",
    "title": "Little Garden",
    "note": "LG-12 one-tap planting in the guide; LG-13 mouse drag scrolls lists; ♥ ✿ £ now in the font. Retest: first day planting, dragging lists with a mouse.",
@@ -27,13 +34,6 @@
    "note": "Recorded music (Kevin MacLeod, CC BY) replaces the synth music; Settings > Credits added",
    "commit": "338f417",
    "published": "2026-12-13T11:46Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "Fewer words: teach by doing",
-   "commit": "7dea52f",
-   "published": "2026-12-13T11:36Z"
   }
  ]
 }
