@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "garden",
+   "title": "Little Garden",
+   "note": "Save folder fixed (old web saves move over once), LG-17 shorter guide line, LG-18 name card later. Retest: an existing garden still loads; first-day guide.",
+   "commit": "a13e990",
+   "published": "2026-12-13T12:15Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Light Mirrors",
    "note": "QA fixes: 44pt menu rows, level-2 curved arrow, unlit planet shapes, map mouse-drag + backdrops + marker.",
@@ -20,13 +27,6 @@
    "note": "Build check: never publish a blank page",
    "commit": "521f3a1",
    "published": "2026-12-13T12:01Z"
-  },
-  {
-   "slug": "garden",
-   "title": "Little Garden",
-   "note": "LG-12 one-tap planting in the guide; LG-13 mouse drag scrolls lists; ♥ ✿ £ now in the font. Retest: first day planting, dragging lists with a mouse.",
-   "commit": "7e89db6",
-   "published": "2026-12-13T11:58Z"
   },
   {
    "slug": "tilt",

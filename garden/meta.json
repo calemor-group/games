@@ -1,7 +1,7 @@
 {
  "slug": "garden",
  "title": "Little Garden",
- "note": "LG-12 one-tap planting in the guide; LG-13 mouse drag scrolls lists; ♥ ✿ £ now in the font. Retest: first day planting, dragging lists with a mouse.",
- "commit": "7e89db6",
- "published": "2026-12-13T11:58Z"
+ "note": "Save folder fixed (old web saves move over once), LG-17 shorter guide line, LG-18 name card later. Retest: an existing garden still loads; first-day guide.",
+ "commit": "a13e990",
+ "published": "2026-12-13T12:15Z"
 }
