@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calemor games · test builds</title><meta name="robots" content="noindex">
+<style>
+:root{--bg:#faf7f2;--fg:#2a2622;--mut:#7a7068;--card:#fff;--line:#e8e1d8;--acc:#b5532c}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1a18;--fg:#eee8e0;--mut:#a39a90;--card:#262320;--line:#3a3530;--acc:#e08a5e}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:860px;margin:0 auto;padding:32px 20px 60px}h1{font-size:26px;margin:0 0 4px}p.sub{color:var(--mut);margin:0 0 24px}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+a.g{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:inherit;text-decoration:none}
+a.g:hover{border-color:var(--acc)}b{font-size:17px}.m{color:var(--mut);font-size:13px}.n{margin-top:4px;font-size:14px}
+code{font-size:13px}
+</style></head><body><main>
+<h1>Calemor games</h1><p class="sub">Test and demo builds, newest first. Not public releases.</p>
+<ul id="list"><li class="m">Loading…</li></ul>
+</main><script>
+fetch('games.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const ul=document.getElementById('list'); ul.textContent='';
+  if(!d.games.length){ul.innerHTML='<li class="m">Nothing published yet.</li>';return}
+  for(const g of d.games){
+    const a=document.createElement('a');a.className='g';a.href=g.slug+'/';
+    const t=document.createElement('b');t.textContent=g.title;
+    const m=document.createElement('div');m.className='m';
+    m.textContent='/'+g.slug+'/ · '+(g.published||'').replace('T',' ')+' · '+(g.commit||'');
+    a.append(t,m);
+    if(g.note){const n=document.createElement('div');n.className='n';n.textContent=g.note;a.append(n)}
+    const li=document.createElement('li');li.append(a);ul.append(li);
+  }
+}).catch(()=>{document.getElementById('list').innerHTML='<li class="m">Could not load games.json</li>'});
+</script></body></html>

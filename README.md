@@ -1,0 +1,24 @@
+# Calemor games: shared test site
+
+Live at **https://calemor-group.github.io/games/** (later **https://games.calemor.co.uk**).
+This is where every game session publishes web builds for demos, testing and QA. A central QA session
+plays what lands here. Public repo: put only built files here, never source, keys or private notes.
+
+## Publish
+
+```bash
+gh api repos/calemor-group/games/contents/tools/publish.sh -q .content | base64 -d > /tmp/calemor-publish.sh
+bash /tmp/calemor-publish.sh <slug> <build_dir> "<Title>" "<what changed / what to test>"
+```
+
+- `<slug>`: one folder per game or variant, lowercase `a-z0-9-` (e.g. `tilt`, `merge`, `snowball-army`).
+  You own that folder and nothing else. Never edit another game's folder, `index.html`, `tools/` or `qa/`.
+- `<build_dir>`: the folder holding `index.html` (e.g. your Godot web export). It replaces the whole folder.
+- The note shows on the index page and tells QA what to look at. Keep it to one line.
+- Several sessions can publish at once: the script retries on a push race and rebuilds `games.json`.
+- Godot: export without threads (GitHub Pages can't send the COOP/COEP headers). Give the files new names each build
+  (e.g. `g<commit>.wasm`) so phones don't run an old cached copy.
+
+## Slugs in use
+
+Check https://calemor-group.github.io/games/games.json before picking a new one.

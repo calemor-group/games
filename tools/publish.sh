@@ -1,0 +1,47 @@
+#!/bin/bash
+# Publish a web build to the shared Calemor games site: https://calemor-group.github.io/games/<slug>/
+#   publish.sh <slug> <build_dir> "<Title>" ["one-line note: what changed / what to test"]
+# - <slug>: lowercase a-z 0-9 -, one folder per game or variant (e.g. tilt, snowball-army). Only that folder changes.
+# - <build_dir>: a folder holding index.html (e.g. a Godot web export).
+# Safe to run from several sessions at once: it retries on a push race and rebuilds games.json from */meta.json.
+# Get it anywhere:  gh api repos/calemor-group/games/contents/tools/publish.sh -q .content | base64 -d > /tmp/publish.sh
+set -euo pipefail
+SLUG="${1:-}"; SRC="${2:-}"; TITLE="${3:-}"; NOTE="${4:-}"
+[[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { sed -n 2,7p "$0" | sed 's/^# \{0,1\}//'; exit 1; }
+case "$SLUG" in tools|qa) echo "'$SLUG' is reserved"; exit 1;; esac
+[ -f "$SRC/index.html" ] || { echo "No index.html in '$SRC'"; exit 1; }
+SRC="$(cd "$SRC" && pwd)"; TITLE="${TITLE:-$SLUG}"
+REPO=calemor-group/games
+CACHE="${GAMES_CACHE:-$HOME/.cache/calemor-games}"
+if [ ! -d "$CACHE/.git" ]; then   # sparse clone: root files, every meta.json, and only this game's folder
+  rm -rf "$CACHE"; gh repo clone "$REPO" "$CACHE" -- -q --depth 1 --filter=blob:none --no-checkout
+fi
+cd "$CACHE"
+git sparse-checkout set --no-cone '/*' '!/*/' '/*/meta.json' "/$SLUG/" >/dev/null
+SRC_COMMIT="$(git -C "$SRC" rev-parse --short HEAD 2>/dev/null || true)"
+[ -n "$SRC_COMMIT" ] || SRC_COMMIT="$(cd "$OLDPWD" && git rev-parse --short HEAD 2>/dev/null || echo '-')"
+for try in 1 2 3 4 5 6; do
+  git fetch -q --depth 1 origin main && git reset -q --hard origin/main
+  rm -rf "$SLUG" && mkdir -p "$SLUG" && cp -R "$SRC/." "$SLUG/" && rm -rf "$SLUG/.git"
+  python3 - "$SLUG" "$TITLE" "$NOTE" "$SRC_COMMIT" <<'PY'
+import json, sys, glob, os, datetime
+slug, title, note, commit = sys.argv[1:5]
+meta = {"slug": slug, "title": title, "note": note, "commit": commit,
+        "published": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
+json.dump(meta, open(f"{slug}/meta.json", "w"), ensure_ascii=False, indent=1)
+games = []
+for p in sorted(glob.glob("*/meta.json")):
+    try: games.append(json.load(open(p)))
+    except Exception: pass
+games.sort(key=lambda g: g.get("published", ""), reverse=True)
+json.dump({"games": games}, open("games.json", "w"), ensure_ascii=False, indent=1)
+PY
+  git add -A -- "$SLUG" games.json
+  git -c user.name="Calemor build" -c user.email="simonyaus@users.noreply.github.com" \
+    commit -qm "$TITLE ($SLUG) $SRC_COMMIT" || { echo "No changes."; exit 0; }
+  if git push -q origin HEAD:main 2>/dev/null; then
+    echo "Published: https://calemor-group.github.io/games/$SLUG/  (live in ~1 min)"; exit 0
+  fi
+  echo "Push race, retrying ($try)..."; sleep $((RANDOM % 5 + 2))
+done
+echo "Gave up after 6 tries"; exit 1
