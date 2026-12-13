@@ -6,6 +6,7 @@
 #   name | timeout seconds | PASS pattern (grep -E, must appear in the log) | command (bash, run from the repo root)
 # plus optional "setup: <bash>" lines, run once first in the same shell; the variables they set are exported to
 # every command (e.g.  setup: source util/lib/common.sh  ). Blank lines and lines starting with # are skipped.
+# A SCRIPT ERROR or Parse Error stops its suite at once (Godot would sit until the timeout).
 # A suite FAILS when: its command exits non-zero (124/137 = it hung and was stopped at the timeout), its log has
 # "SCRIPT ERROR", "Parse Error" or a line starting with the word FAIL ("FAIL x", "FAIL:"; not "FAILS: []"), or its PASS pattern is missing from the log.
 # Logs: $RUN_SUITES_LOGS (default build/test_logs/). Last line: "ALL PASS (n suites)" (exit 0) or
@@ -15,7 +16,12 @@
 # (or report/off) to set its own. Known engine noise is skipped: grep -E patterns, one per line, in
 # tools/error_allow.txt (every game) and <suites dir>/error_allow.txt (this game).
 set -uo pipefail
-LIST="${1:-}"; [ -n "$LIST" ] && [ -f "$LIST" ] || { sed -n 2,17p "$0"; exit 2; }
+# Run from a private copy: bash reads a script as it goes, so an update of this file during a run could be half-read.
+if [ -z "${RUN_SUITES_HOME:-}" ]; then
+  export RUN_SUITES_HOME="$(cd "$(dirname "$0")" && pwd)"
+  copy="$(mktemp "${TMPDIR:-/tmp}/run_suites.XXXXXX")" && cp "$0" "$copy" && exec bash "$copy" "$@"
+fi
+LIST="${1:-}"; [ -n "$LIST" ] && [ -f "$LIST" ] || { sed -n 2,18p "$0"; exit 2; }
 shift; ONLY=" $* "
 LIST="$(cd "$(dirname "$LIST")" && pwd)/$(basename "$LIST")"
 ROOT="$(git -C "$(dirname "$LIST")" rev-parse --show-toplevel 2>/dev/null)" || ROOT="$(cd "$(dirname "$LIST")/.." && pwd)"
@@ -24,8 +30,8 @@ TO="$(command -v timeout || command -v gtimeout || true)"
 [ -n "$TO" ] || { echo "TESTS FAILED: no timeout command (brew install coreutils)"; exit 1; }
 cd "$ROOT"
 ERRMODE="${RUN_SUITES_ERRORS:-report}"
-ALLOW="$(mktemp)"; trap 'rm -f "$ALLOW"' EXIT
-cat "$(dirname "$0")/error_allow.txt" "$(dirname "$LIST")/error_allow.txt" 2>/dev/null | grep -v -E '^\s*(#|$)' > "$ALLOW" || true
+ALLOW="$(mktemp)"; trap 'rm -f "$ALLOW"; case "$0" in */run_suites.??????) rm -f "$0";; esac' EXIT
+cat "$RUN_SUITES_HOME/error_allow.txt" "$(dirname "$LIST")/error_allow.txt" 2>/dev/null | grep -v -E '^\s*(#|$)' > "$ALLOW" || true
 
 # setup lines, with every variable they set exported to the suites
 set -a
@@ -48,10 +54,19 @@ while IFS= read -r line; do
   [ "$ONLY" = "  " ] || [[ "$ONLY" == *" $name "* ]] || continue
   n=$((n + 1)); log="$LOGS/$name.log"
   start=$(date +%s)
-  "$TO" --kill-after=10 "$secs" bash -c "$cmd" > "$log" 2>&1 < /dev/null
-  code=$?
+  "$TO" --kill-after=10 "$secs" bash -c "$cmd" > "$log" 2>&1 < /dev/null &
+  pid=$!; early=""
+  # Fail fast: Godot never quits after a SCRIPT ERROR, so stop the suite as soon as one shows (2 s to finish writing).
+  { while kill -0 "$pid" 2>/dev/null; do
+    if grep -q -E "SCRIPT ERROR|Parse Error" "$log" 2>/dev/null; then
+      sleep 2; early=1; kill -TERM "$pid" 2>/dev/null; sleep 1; kill -KILL "$pid" 2>/dev/null; break
+    fi
+    sleep 1
+  done
+  wait "$pid"; code=$?; } 2>/dev/null   # (no "Terminated" job notice when a suite is stopped)
   why=""
-  [ $code -eq 124 ] || [ $code -eq 137 ] && why="hung: stopped after ${secs}s"
+  [ -n "$early" ] && why="stopped early: $(grep -m 1 -E "SCRIPT ERROR|Parse Error" "$log" | cut -c1-140)"
+  [ -z "$why" ] && { [ $code -eq 124 ] || [ $code -eq 137 ]; } && why="hung: stopped after ${secs}s"
   [ -z "$why" ] && [ $code -ne 0 ] && why="exit code $code"
   bad="$(grep -m 3 -E "SCRIPT ERROR|Parse Error|^[[:space:]]*FAIL([[:space:]]|:|$)" "$log" | cut -c1-160)"
   [ -z "$why" ] && [ -n "$bad" ] && why="$(echo "$bad" | head -1)"

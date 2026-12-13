@@ -5,7 +5,7 @@ set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT
 mkdir -p "$T/repo/qa"; cd "$T/repo" && git init -q .
-export RUN_SUITES_LOGS="$T/logs"
+export RUN_SUITES_LOGS="$T/logs"; mkdir -p "$T/tmp"; export TMPDIR="$T/tmp"
 bad=0
 check() { if eval "$2"; then echo "ok   $1"; else echo "BAD  $1"; bad=1; fi; }
 
@@ -62,6 +62,11 @@ printf 'noisy | 10 | ^PASS | echo "ERROR: real"; echo PASS | errors=fail\n' > qa
 "$HERE/run_suites.sh" qa/suites.txt > /dev/null; code=$?
 check "per-suite errors=fail: fails on a real ERROR" "[ $code -eq 1 ]"
 rm -f qa/error_allow.txt
+
+printf 'stuck | 30 | ^PASS | echo "SCRIPT ERROR: boom"; sleep 60; echo PASS\n' > qa/suites.txt
+start=$(date +%s); out="$("$HERE/run_suites.sh" qa/suites.txt)"; code=$?; took=$(( $(date +%s) - start ))
+check "SCRIPT ERROR then stuck: stopped early (${took}s, limit 30s)" "[ $code -eq 1 ] && [ $took -lt 10 ] && echo \"\$out\" | grep -q 'stopped early'"
+check "the runner's private copy is cleaned up" "[ -z \"\$(ls \"\$TMPDIR\")\" ]"
 
 printf 'setup: false\ngood | 10 | ^PASS | echo PASS\n' > qa/suites.txt
 "$HERE/run_suites.sh" qa/suites.txt > /dev/null; code=$?

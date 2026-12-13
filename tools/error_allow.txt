@@ -1,3 +1,7 @@
 # Engine noise every game may print, never a game bug (grep -E, one per line). Add with a reason.
 # Headless Godot shutting down: "ERROR: N RID allocations of type 'X' were leaked at exit." (every game, 2026-12-13)
 were leaked at exit
+# Windowed screenshot suites at quit: static texture caches still hold textures (Crumble 91b48a2, 2026-12-13).
+# "ERROR: Texture with GL ID 123: leaked 4096 bytes." and "ERROR: 7 resources still in use at exit."
+Texture with GL ID [0-9]+: leaked [0-9]+ bytes
+[0-9]+ resources still in use at exit

@@ -60,6 +60,11 @@ Each game lists its suites in `qa/suites.txt` (`name | timeout | PASS pattern | 
     setup: source util/lib/common.sh; Q="$(make_qa_copy tests)"
     card_check | 300 | ^PASS card check | "$GODOT" --headless --path "$Q" --resolution 540x960 --script res://qa/card_check.gd
 
+**Run a pinned copy, never the hub file in place** (a hub update mid-run was once half-read by bash): keep a
+reviewed copy in the game's repo (preferred: `qa/scripts/run_suites.sh` + `error_allow.txt`, re-copied on purpose when
+the hub's changes), or at least copy it to a temp file before running. The runner also re-runs itself from a private
+temp copy as its first step. A `SCRIPT ERROR` / `Parse Error` stops its suite at once (Godot never quits after one).
+
 `tools/run_suites.sh qa/suites.txt card_check` runs only the named ones. The runner's own check:
 `tools/run_suites_selftest.sh` (a fake SCRIPT ERROR, hang, FAIL line, missing PASS and bad exit must all fail).
 
