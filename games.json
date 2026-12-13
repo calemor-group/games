@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Street shop: My street > Street shop (sunset, night with neon, sign sets)",
+   "commit": "f07f92b",
+   "published": "2026-12-13T11:57Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Light Mirrors",
    "note": "Space re-theme (Codex art), average-player difficulty re-bake, daily puzzle + share, arrow-only level 1, picture new-piece cards, win card low. Test: level 1 with no text, menu > Daily puzzle > Share, 31/61/91/121 new-piece cards, How to play, a chapter 6+ level.",
@@ -13,13 +20,6 @@
    "note": "Recorded music (Kevin MacLeod, CC BY) replaces the synth music; Settings > Credits added",
    "commit": "338f417",
    "published": "2026-12-13T11:46Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Guide: pointing hand, guide line stays, bigger How to play icons",
-   "commit": "66f7f83",
-   "published": "2026-12-13T11:42Z"
   },
   {
    "slug": "match3-crumble",
