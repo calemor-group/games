@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "Opens straight into Crumble Cottage (no prototype menu)",
+   "commit": "01d66fe",
+   "published": "2026-12-13T12:28Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Shop buttons 44+ CSS px; Developer > Coins to 0 for the not-enough-coins toast; Chinese line breaks",
@@ -20,13 +27,6 @@
    "note": "QA fixes: 44pt menu rows, level-2 curved arrow, unlit planet shapes, map mouse-drag + backdrops + marker.",
    "commit": "27672bd",
    "published": "2026-12-13T12:10Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "Build check: never publish a blank page",
-   "commit": "521f3a1",
-   "published": "2026-12-13T12:01Z"
   },
   {
    "slug": "tilt",

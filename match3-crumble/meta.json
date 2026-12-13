@@ -1,7 +1,7 @@
 {
  "slug": "match3-crumble",
  "title": "Crumble Cottage (match-3)",
- "note": "Build check: never publish a blank page",
- "commit": "521f3a1",
- "published": "2026-12-13T12:01Z"
+ "note": "Opens straight into Crumble Cottage (no prototype menu)",
+ "commit": "01d66fe",
+ "published": "2026-12-13T12:28Z"
 }
