@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Festival packs (stand-in art) in the Street shop; shop QA fixes",
+   "commit": "e809836",
+   "published": "2026-12-13T12:03Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Light Mirrors",
    "note": "Fix for blank 1b62905 (RegEx on the slim web engine). Space theme, daily puzzle, arrow-only level 1.",
@@ -20,13 +27,6 @@
    "note": "LG-12 one-tap planting in the guide; LG-13 mouse drag scrolls lists; ♥ ✿ £ now in the font. Retest: first day planting, dragging lists with a mouse.",
    "commit": "7e89db6",
    "published": "2026-12-13T11:58Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Street shop: My street > Street shop (sunset, night with neon, sign sets)",
-   "commit": "f07f92b",
-   "published": "2026-12-13T11:57Z"
   },
   {
    "slug": "tilt",
