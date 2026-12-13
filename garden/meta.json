@@ -1,7 +1,7 @@
 {
  "slug": "garden",
  "title": "Little Garden",
- "note": "Privacy page now uses the shared template (Q23)",
- "commit": "a616a02",
- "published": "2026-12-13T17:23Z"
+ "note": "Store-look polish: launch title, gear, glowing bed highlight, wood hint pill",
+ "commit": "10615ab",
+ "published": "2026-12-13T18:31Z"
 }

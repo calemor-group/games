@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "garden",
+   "title": "Little Garden",
+   "note": "Store-look polish: launch title, gear, glowing bed highlight, wood hint pill",
+   "commit": "10615ab",
+   "published": "2026-12-13T18:31Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Little Satellites",
    "note": "Little Satellites a79801e",
@@ -27,13 +34,6 @@
    "note": "Privacy page from the shared template (support@calemor.co.uk)",
    "commit": "4c4eceb",
    "published": "2026-12-13T17:26Z"
-  },
-  {
-   "slug": "garden",
-   "title": "Little Garden",
-   "note": "Privacy page now uses the shared template (Q23)",
-   "commit": "a616a02",
-   "published": "2026-12-13T17:23Z"
   }
  ]
 }
