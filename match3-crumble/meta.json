@@ -1,0 +1,7 @@
+{
+ "slug": "match3-crumble",
+ "title": "Crumble Cottage (match-3)",
+ "note": "Match-3 with grandma's kitchen home: test level flow, out of moves, leave prompt, win -> Continue home -> spend star on a kitchen job. Opens on the prototype menu; Crumble Cottage is first.",
+ "commit": "04a75fa",
+ "published": "2026-12-13T09:46Z"
+}
