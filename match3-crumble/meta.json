@@ -1,7 +1,7 @@
 {
  "slug": "match3-crumble",
  "title": "Crumble Cottage (match-3)",
- "note": "First five minutes: star fly-in after a win, wider board in portrait, hints under the board, steady panel during restore, readable +30 coins",
- "commit": "a1bf4c0",
- "published": "2026-12-13T10:59Z"
+ "note": "Own save folder (old saves carried over)",
+ "commit": "05a5ca0",
+ "published": "2026-12-13T11:10Z"
 }
