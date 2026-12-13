@@ -1,7 +1,7 @@
 {
  "slug": "merge",
- "title": "Merge Garden (Hong Kong)",
- "note": "QA round 2: landmarks on screen in portrait (M-007), 2-line footers, readable New toast, float under cards, sketch in the colour-in card, deep green buttons, level card as icon rows",
- "commit": "ffc76c2",
- "published": "2026-12-13T11:01Z"
+ "title": "Dim Sum Street 點心街",
+ "note": "Renamed Dim Sum Street 點心街; Cantonese shop signs on the home street",
+ "commit": "0440faa",
+ "published": "2026-12-13T11:03Z"
 }
