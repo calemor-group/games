@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Little Satellites",
+   "note": "Little Satellites d7e6f88",
+   "commit": "d7e6f88",
+   "published": "2026-12-13T17:24Z"
+  },
+  {
    "slug": "garden",
    "title": "Little Garden",
    "note": "Privacy page now uses the shared template (Q23)",
@@ -20,13 +27,6 @@
    "note": "Renamed to Roly Pots (斜斜滾); free tier 1-100 in store builds",
    "commit": "c60825b",
    "published": "2026-12-13T17:03Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Light Mirrors",
-   "note": "LM-020 daily date fix (header = today's date).",
-   "commit": "3fb014f",
-   "published": "2026-12-13T13:01Z"
   },
   {
    "slug": "match3-crumble",
