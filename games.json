@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Saves: pinned folder + old saves brought back; MG-18 full-width street",
+   "commit": "a5aad5e",
+   "published": "2026-12-13T11:11Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "Own save folder (old saves carried over)",
@@ -13,13 +20,6 @@
    "note": "Level list is now one scrolling painted garden map (10 chapter scenes, gates, landmarks); test scrolling, Back to level, chapter picker, wide layout",
    "commit": "ff77e31",
    "published": "2026-12-13T11:05Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Round 3: all shop signs on narrow phones, daily-done card shows the item, Developer > Gift box now, firmer labels",
-   "commit": "a7a77ff",
-   "published": "2026-12-13T11:04Z"
   },
   {
    "slug": "garden",
