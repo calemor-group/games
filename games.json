@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "garden",
+   "title": "Little Garden",
+   "note": "Privacy page now uses the shared template (Q23)",
+   "commit": "a616a02",
+   "published": "2026-12-13T17:23Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "No game change: adds privacy.html (shared template)",
@@ -13,13 +20,6 @@
    "note": "Renamed to Roly Pots (斜斜滾); free tier 1-100 in store builds",
    "commit": "c60825b",
    "published": "2026-12-13T17:03Z"
-  },
-  {
-   "slug": "garden",
-   "title": "Little Garden",
-   "note": "LG-21 one-idea Requests tip with picture; LG-22 no lone last word; LG-23 bigger close X; LG-24 bigger How to play pictures. Retest: first sale tip, guide lines, How to play.",
-   "commit": "2fb7248",
-   "published": "2026-12-13T14:33Z"
   },
   {
    "slug": "mirrors",
