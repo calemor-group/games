@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
-   "note": "Renamed Dim Sum Street 點心街; Cantonese shop signs on the home street",
-   "commit": "0440faa",
-   "published": "2026-12-13T11:03Z"
+   "note": "Round 3: all shop signs on narrow phones, daily-done card shows the item, Developer > Gift box now, firmer labels",
+   "commit": "a7a77ff",
+   "published": "2026-12-13T11:04Z"
   },
   {
    "slug": "match3-crumble",
