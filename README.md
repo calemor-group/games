@@ -38,6 +38,16 @@ the browser console. Any script error (SCRIPT ERROR, Parse Error, "Identifier ..
 `SMOKE=0` skips it in an emergency. Build rules that go with it: font checks live in qa/ scripts, never game scripts;
 nothing that ships to the web may use classes the slim web engine lacks (RegEx, RichTextLabel, PopupMenu, SpinBox, Tree, 3D).
 
+## Privacy page (Q23 = A, all games)
+
+One shared template, `tools/privacy-template.html`, contact support@calemor.co.uk. Never hand-edit a game's copy;
+fill it per game and ship it as `<build>/privacy.html` (served at `/<slug>/privacy.html`):
+
+    tools/privacy.sh "Roly Pots" "斜斜滾" --purchases --crazygames > <build_dir>/privacy.html
+
+`--purchases` adds the Apple section, `--crazygames` the CrazyGames-save line, `--extra f.html` / `--extra-zh f.html`
+a game's own section (e.g. Sharing). `--date YYYY-MM-DD` sets "Last updated" (default today).
+
 ## QA: measuring sizes
 
 Measure every size in CSS px (= iOS pt), never raw screenshot pixels, and write the unit in every size finding.
