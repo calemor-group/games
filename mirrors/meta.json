@@ -1,7 +1,7 @@
 {
  "slug": "mirrors",
  "title": "Light Mirrors",
- "note": "QA fixes: 44pt menu rows, level-2 curved arrow, unlit planet shapes, map mouse-drag + backdrops + marker.",
- "commit": "27672bd",
- "published": "2026-12-13T12:10Z"
+ "note": "Daily card Share button fix (LM-019); store code is iOS-only (web unchanged).",
+ "commit": "4a4684d",
+ "published": "2026-12-13T12:55Z"
 }
