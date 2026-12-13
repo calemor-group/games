@@ -3,9 +3,9 @@
   {
    "slug": "tilt",
    "title": "Roly Pots",
-   "note": "Store-look layout: full-screen scene, bigger garden, no empty bands (TG-063)",
-   "commit": "5896d82",
-   "published": "2026-12-13T22:43Z"
+   "note": "QA store-look fixes: wide home scene + card, full-screen card dim, header pill, readable captions",
+   "commit": "01f2b3e",
+   "published": "2026-12-13T23:46Z"
   },
   {
    "slug": "match3-crumble",
