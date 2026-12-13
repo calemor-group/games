@@ -1,7 +1,7 @@
 {
  "slug": "mirrors",
  "title": "Light Mirrors",
- "note": "300 levels, 10 chapters; new pieces at 31 glass, 61 half mirror, 91 portals, 121 shadow crystals; How to play is now pictures. Test: menu > Developer: open all levels, then 31/61/91/121 (New-piece card), How to play, readability where colours share a path.",
- "commit": "5302977",
- "published": "2026-12-13T09:59Z"
+ "note": "Space re-theme (Codex art), average-player difficulty re-bake, daily puzzle + share, arrow-only level 1, picture new-piece cards, win card low. Test: level 1 with no text, menu > Daily puzzle > Share, 31/61/91/121 new-piece cards, How to play, a chapter 6+ level.",
+ "commit": "1b62905",
+ "published": "2026-12-13T11:57Z"
 }
