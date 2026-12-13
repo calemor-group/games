@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Tilt Garden",
+   "note": "Level 3 line now names Undo, Hint and Restart",
+   "commit": "61c5637",
+   "published": "2026-12-13T13:07Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Light Mirrors",
    "note": "LM-020 daily date fix (header = today's date).",
    "commit": "3fb014f",
    "published": "2026-12-13T13:01Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Tilt Garden",
-   "note": "QA fixes TG-050..060 (bigger stones, readable picker, Settings 44pt), wordless level 1 teaching + How to play, 斜斜滾 Chinese name, privacy.html",
-   "commit": "6b3fba7",
-   "published": "2026-12-13T12:54Z"
   },
   {
    "slug": "merge",
