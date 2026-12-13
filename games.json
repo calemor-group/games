@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "Now built from its own repo (calemor-group/crumble-cottage), privacy page",
+   "commit": "857fba7",
+   "published": "2026-12-13T17:25Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Little Satellites",
    "note": "Little Satellites d7e6f88",
@@ -27,13 +34,6 @@
    "note": "Renamed to Roly Pots (斜斜滾); free tier 1-100 in store builds",
    "commit": "c60825b",
    "published": "2026-12-13T17:03Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "Opens straight into Crumble Cottage (no prototype menu)",
-   "commit": "01d66fe",
-   "published": "2026-12-13T12:28Z"
   }
  ]
 }
