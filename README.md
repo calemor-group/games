@@ -48,6 +48,19 @@ fill it per game and ship it as `<build>/privacy.html` (served at `/<slug>/priva
 `--purchases` adds the Apple section, `--crazygames` the CrazyGames-save line, `--extra f.html` / `--extra-zh f.html`
 a game's own section (e.g. Sharing; the zh one in written Chinese 書面語, not spoken Cantonese). `--date YYYY-MM-DD` sets "Last updated" (default today).
 
+## Tests: one runner for every game (M-015)
+
+`tools/run_suites.sh qa/suites.txt` runs a game's test suites and passes only if every one does: a suite fails on
+a non-zero exit, a hang (stopped at its timeout), any `SCRIPT ERROR` / `Parse Error` / `FAIL` line, or a missing
+PASS line. Last line: `ALL PASS (n suites)` or `TESTS FAILED: <names>` (exit 1). Logs in `build/test_logs/`.
+Each game lists its suites in `qa/suites.txt` (`name | timeout | PASS pattern | command`, plus `setup:` lines):
+
+    setup: source util/lib/common.sh; Q="$(make_qa_copy tests)"
+    card_check | 300 | ^PASS card check | "$GODOT" --headless --path "$Q" --resolution 540x960 --script res://qa/card_check.gd
+
+`tools/run_suites.sh qa/suites.txt card_check` runs only the named ones. The runner's own check:
+`tools/run_suites_selftest.sh` (a fake SCRIPT ERROR, hang, FAIL line, missing PASS and bad exit must all fail).
+
 ## QA: measuring sizes
 
 Measure every size in CSS px (= iOS pt), never raw screenshot pixels, and write the unit in every size finding.
