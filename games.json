@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Paving seam gone at 390x844; toast is a padded pill",
+   "commit": "82995e4",
+   "published": "2026-12-13T12:36Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "Opens straight into Crumble Cottage (no prototype menu)",
    "commit": "01d66fe",
    "published": "2026-12-13T12:28Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Shop buttons 44+ CSS px; Developer > Coins to 0 for the not-enough-coins toast; Chinese line breaks",
-   "commit": "a31d457",
-   "published": "2026-12-13T12:21Z"
   },
   {
    "slug": "garden",
