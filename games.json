@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Merge Garden (Hong Kong)",
-   "note": "No energy; landmarks start as pencil sketches and coins colour them in (brush pill at the top); My street has 4 pages; 30 levels (Menu > Developer > +5 levels)",
-   "commit": "167a4fb",
-   "published": "2026-12-13T09:47Z"
+   "note": "QA fixes: framed My street on wide windows, peek page for the next region, coins fly + customer word on delivery, crates on locked cells, orange Back",
+   "commit": "c370ecf",
+   "published": "2026-12-13T09:53Z"
   },
   {
    "slug": "match3-crumble",
