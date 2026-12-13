@@ -1,1 +1,11 @@
-{"games":[]}
+{
+ "games": [
+  {
+   "slug": "test-a",
+   "title": "Test A",
+   "note": "race test",
+   "commit": "-",
+   "published": "2026-12-13T09:42Z"
+  }
+ ]
+}
