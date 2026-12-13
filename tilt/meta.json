@@ -1,7 +1,7 @@
 {
  "slug": "tilt",
  "title": "Tilt Garden",
- "note": "Recorded music (Kevin MacLeod, CC BY) replaces the synth music; Settings > Credits added",
- "commit": "338f417",
- "published": "2026-12-13T11:46Z"
+ "note": "QA fixes TG-050..060 (bigger stones, readable picker, Settings 44pt), wordless level 1 teaching + How to play, 斜斜滾 Chinese name, privacy.html",
+ "commit": "6b3fba7",
+ "published": "2026-12-13T12:54Z"
 }
