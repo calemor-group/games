@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 80e29b9",
+   "commit": "80e29b9",
+   "published": "2026-12-13T22:20Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Little Satellites",
    "note": "Little Satellites 4e020e0",
@@ -20,13 +27,6 @@
    "note": "Tall phones: no empty band above the board (painting taller); crate lock seals instead of Lv tags; zh privacy wording",
    "commit": "e2f124b",
    "published": "2026-12-13T17:56Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "Old saves carried over; no lives on web (try ?storepreview)",
-   "commit": "f5316b8",
-   "published": "2026-12-13T17:31Z"
   },
   {
    "slug": "tilt",
