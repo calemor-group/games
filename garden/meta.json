@@ -1,7 +1,7 @@
 {
  "slug": "garden",
  "title": "Little Garden",
- "note": "Save folder fixed (old web saves move over once), LG-17 shorter guide line, LG-18 name card later. Retest: an existing garden still loads; first-day guide.",
- "commit": "a13e990",
- "published": "2026-12-13T12:15Z"
+ "note": "Onboarding rework: guide = picture + few words per step, How to play = picture rows; every tap target 44 pt on a 390 phone (LG-19); Developer > Start as a new player (LG-20). Retest: first-day guide as a new player, How to play, Village buttons.",
+ "commit": "cb102a5",
+ "published": "2026-12-13T13:53Z"
 }
