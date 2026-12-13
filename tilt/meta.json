@@ -1,7 +1,7 @@
 {
  "slug": "tilt",
  "title": "Tilt Garden",
- "note": "Level list is now one scrolling painted garden map (10 chapter scenes, gates, landmarks); test scrolling, Back to level, chapter picker, wide layout",
- "commit": "ff77e31",
- "published": "2026-12-13T11:05Z"
+ "note": "Recorded music (Kevin MacLeod, CC BY) replaces the synth music; Settings > Credits added",
+ "commit": "338f417",
+ "published": "2026-12-13T11:46Z"
 }
