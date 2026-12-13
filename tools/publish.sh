@@ -40,7 +40,7 @@ PY
   git -c user.name="Calemor build" -c user.email="simonyaus@users.noreply.github.com" \
     commit -qm "$TITLE ($SLUG) $SRC_COMMIT" || { echo "No changes."; exit 0; }
   if git push -q origin HEAD:main 2>/dev/null; then
-    echo "Published: https://games.calemor.co.uk/$SLUG/  (live in ~1 min)"; exit 0
+    echo "Published: https://games.calemor.co.uk/$SLUG/  (live in ~1 min)"; echo "Test this build (skips the browser cache): https://games.calemor.co.uk/$SLUG/?v=$SRC_COMMIT"; exit 0
   fi
   echo "Push race, retrying ($try)..."; sleep $((RANDOM % 5 + 2))
 done
