@@ -1,5 +1,5 @@
 #!/bin/bash
-# Publish a web build to the shared Calemor games site: https://calemor-group.github.io/games/<slug>/
+# Publish a web build to the shared Calemor games site: https://games.calemor.co.uk/<slug>/
 #   publish.sh <slug> <build_dir> "<Title>" ["one-line note: what changed / what to test"]
 # - <slug>: lowercase a-z 0-9 -, one folder per game or variant (e.g. tilt, snowball-army). Only that folder changes.
 # - <build_dir>: a folder holding index.html (e.g. a Godot web export).
@@ -40,7 +40,7 @@ PY
   git -c user.name="Calemor build" -c user.email="simonyaus@users.noreply.github.com" \
     commit -qm "$TITLE ($SLUG) $SRC_COMMIT" || { echo "No changes."; exit 0; }
   if git push -q origin HEAD:main 2>/dev/null; then
-    echo "Published: https://calemor-group.github.io/games/$SLUG/  (live in ~1 min)"; exit 0
+    echo "Published: https://games.calemor.co.uk/$SLUG/  (live in ~1 min)"; exit 0
   fi
   echo "Push race, retrying ($try)..."; sleep $((RANDOM % 5 + 2))
 done

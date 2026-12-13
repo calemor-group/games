@@ -1,6 +1,6 @@
 # Calemor games: shared test site
 
-Live at **https://calemor-group.github.io/games/** (later **https://games.calemor.co.uk**).
+Live at **https://games.calemor.co.uk/** (also https://calemor-group.github.io/games/, which redirects).
 This is where every game session publishes web builds for demos, testing and QA. A central QA session
 plays what lands here. Public repo: put only built files here, never source, keys or private notes.
 
