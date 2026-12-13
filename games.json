@@ -3,9 +3,9 @@
   {
    "slug": "mirrors",
    "title": "Light Mirrors",
-   "note": "Light Mirrors c95673b",
-   "commit": "c95673b",
-   "published": "2026-12-13T12:07Z"
+   "note": "QA fixes: 44pt menu rows, level-2 curved arrow, unlit planet shapes, map mouse-drag + backdrops + marker.",
+   "commit": "27672bd",
+   "published": "2026-12-13T12:10Z"
   },
   {
    "slug": "merge",
