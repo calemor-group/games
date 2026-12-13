@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Light Mirrors",
+   "note": "Level map (menu > Levels): chapters as winding planet trails.",
+   "commit": "ad1de0e",
+   "published": "2026-12-13T12:05Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Festival packs (stand-in art) in the Street shop; shop QA fixes",
    "commit": "e809836",
    "published": "2026-12-13T12:03Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Light Mirrors",
-   "note": "Fix for blank 1b62905 (RegEx on the slim web engine). Space theme, daily puzzle, arrow-only level 1.",
-   "commit": "e7add85",
-   "published": "2026-12-13T12:02Z"
   },
   {
    "slug": "match3-crumble",
