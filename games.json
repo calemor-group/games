@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 4c2cbdd",
+   "commit": "4c2cbdd",
+   "published": "2026-12-14T09:42Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Heavier sign strokes; 陳師傅涼茶",
@@ -20,13 +27,6 @@
    "note": "build 10840f9",
    "commit": "10840f9",
    "published": "2026-12-14T09:13Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 3a97996",
-   "commit": "3a97996",
-   "published": "2026-12-14T08:09Z"
   },
   {
    "slug": "garden",
