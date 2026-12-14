@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "fix/pack-arrival: Simon S1-S5 (pack card, street settings, arrow sound, festival looks)",
+   "commit": "34c85e4",
+   "published": "2026-12-14T21:29Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "1.0 final candidate: Settings tidy + price signs",
@@ -13,13 +20,6 @@
    "note": "Orbitlight 7137467",
    "commit": "7137467",
    "published": "2026-12-14T18:00Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Font keeps currency signs for StoreKit prices; test guards them (QA Medium)",
-   "commit": "393d5b5",
-   "published": "2026-12-14T17:53Z"
   },
   {
    "slug": "garden",
