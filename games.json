@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Shop sign words lean with their boards",
+   "commit": "6aa1f8e",
+   "published": "2026-12-14T10:47Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 0f7520e",
@@ -20,13 +27,6 @@
    "note": "New app icon (E, Sir Bramble with sprout): favicon + apple-touch",
    "commit": "50c36fb",
    "published": "2026-12-14T10:06Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Code review: sunset street fix, dead helpers removed, named layout numbers, docs",
-   "commit": "9ef362c",
-   "published": "2026-12-14T09:43Z"
   },
   {
    "slug": "tilt",

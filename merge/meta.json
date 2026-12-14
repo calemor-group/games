@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "Code review: sunset street fix, dead helpers removed, named layout numbers, docs",
- "commit": "9ef362c",
- "published": "2026-12-14T09:43Z"
+ "note": "Shop sign words lean with their boards",
+ "commit": "6aa1f8e",
+ "published": "2026-12-14T10:47Z"
 }
