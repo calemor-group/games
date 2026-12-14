@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 312a8a3",
+   "commit": "312a8a3",
+   "published": "2026-12-14T22:01Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "fix/pack-arrival b00cd2a: festival looks fixed (lantern crash), moon placement, card buttons",
@@ -13,13 +20,6 @@
    "note": "1.0 final candidate: Settings tidy + price signs",
    "commit": "31ab070",
    "published": "2026-12-14T19:46Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 7137467",
-   "commit": "7137467",
-   "published": "2026-12-14T18:00Z"
   },
   {
    "slug": "garden",
