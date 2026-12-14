@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight c385a36",
+   "commit": "c385a36",
+   "published": "2026-12-14T05:07Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 49bdb7e",
@@ -13,13 +20,6 @@
    "note": "Loading screen: new Dim Sum Street title (no old flower icon)",
    "commit": "5cf3396",
    "published": "2026-12-14T04:52Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 1ee39e9",
-   "commit": "1ee39e9",
-   "published": "2026-12-14T04:43Z"
   },
   {
    "slug": "tilt",
