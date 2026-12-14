@@ -1,7 +1,7 @@
 {
  "slug": "tilt",
  "title": "Roly Pots",
- "note": "Stone courtyard board (TG-081), code tidy-up, shot fix",
- "commit": "ac5c1f3",
- "published": "2026-12-14T12:09Z"
+ "note": "Arrow tiles + pebble contrast (TG-082/083), support page",
+ "commit": "6787bf0",
+ "published": "2026-12-14T12:35Z"
 }

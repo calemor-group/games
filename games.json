@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Arrow tiles + pebble contrast (TG-082/083), support page",
+   "commit": "6787bf0",
+   "published": "2026-12-14T12:35Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build fa6b612",
@@ -13,13 +20,6 @@
    "note": "Colour-in hint wording (Q21 A)",
    "commit": "915a476",
    "published": "2026-12-14T12:24Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "Stone courtyard board (TG-081), code tidy-up, shot fix",
-   "commit": "ac5c1f3",
-   "published": "2026-12-14T12:09Z"
   },
   {
    "slug": "mirrors",
