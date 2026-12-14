@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 7265edf",
+   "commit": "7265edf",
+   "published": "2026-12-14T06:57Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "Mud card shows the mud",
@@ -27,13 +34,6 @@
    "note": "Seedling Lane 3476aee: title logo splash, garden capped 4x4, calmer beds, decor strip, village scene",
    "commit": "3476aee",
    "published": "2026-12-14T06:09Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 14ffb1f",
-   "commit": "14ffb1f",
-   "published": "2026-12-14T05:54Z"
   }
  ]
 }
