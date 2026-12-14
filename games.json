@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight e4979e4",
+   "commit": "e4979e4",
+   "published": "2026-12-14T07:04Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "Mud card seed in mud; full-bleed app icon",
@@ -20,13 +27,6 @@
    "note": "Moon nudge",
    "commit": "5ee0244",
    "published": "2026-12-14T06:28Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 7e843a1",
-   "commit": "7e843a1",
-   "published": "2026-12-14T06:11Z"
   },
   {
    "slug": "garden",
