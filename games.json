@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 3ee8059",
+   "commit": "3ee8059",
+   "published": "2026-12-14T10:02Z"
+  },
+  {
    "slug": "garden",
    "title": "Seedling Lane",
    "note": "Code tidy (no game change): tests moved out of the game file, dead code removed. Regression + smoothness recheck please.",
@@ -27,13 +34,6 @@
    "note": "New app icon (rolling seed)",
    "commit": "4cc9339",
    "published": "2026-12-14T09:14Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 10840f9",
-   "commit": "10840f9",
-   "published": "2026-12-14T09:13Z"
   }
  ]
 }
