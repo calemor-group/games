@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Web favicon + apple-touch-icon",
+   "commit": "8166220",
+   "published": "2026-12-14T07:07Z"
+  },
+  {
    "slug": "garden",
    "title": "Seedling Lane",
    "note": "Seedling Lane: favicon + touch icon, app renamed",
@@ -13,13 +20,6 @@
    "note": "Orbitlight e4979e4",
    "commit": "e4979e4",
    "published": "2026-12-14T07:04Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "Mud card seed in mud; full-bleed app icon",
-   "commit": "4e42a47",
-   "published": "2026-12-14T07:01Z"
   },
   {
    "slug": "match3-crumble",
