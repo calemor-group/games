@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 1ee39e9",
+   "commit": "1ee39e9",
+   "published": "2026-12-14T04:43Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Street strip polish: neon clear of sign, smaller stools, My street pill clear, short strips less crowded",
    "commit": "0874c30",
    "published": "2026-12-14T04:34Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 3a292ff",
-   "commit": "3a292ff",
-   "published": "2026-12-14T04:33Z"
   },
   {
    "slug": "tilt",
