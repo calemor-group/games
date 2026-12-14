@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 7e843a1",
+   "commit": "7e843a1",
+   "published": "2026-12-14T06:11Z"
+  },
+  {
    "slug": "garden",
    "title": "Seedling Lane",
    "note": "Seedling Lane 3476aee: title logo splash, garden capped 4x4, calmer beds, decor strip, village scene",
@@ -12,13 +19,6 @@
    "title": "Dim Sum Street 點心街",
    "note": "Festival packs now have real pictures (Mid-Autumn, Lunar New Year: free on web via the shop)",
    "commit": "9678e19",
-   "published": "2026-12-14T06:05Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 51b7081",
-   "commit": "51b7081",
    "published": "2026-12-14T06:05Z"
   },
   {
