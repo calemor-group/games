@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight e99e371",
+   "commit": "e99e371",
+   "published": "2026-12-14T16:21Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "My street arrows 64x64 (QA Low)",
@@ -13,13 +20,6 @@
    "note": "release/1.0: refactor + captioned store set (QA candidate)",
    "commit": "be7fc23",
    "published": "2026-12-14T15:54Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 2291dd9",
-   "commit": "2291dd9",
-   "published": "2026-12-14T15:25Z"
   },
   {
    "slug": "garden",
