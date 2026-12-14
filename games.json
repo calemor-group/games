@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 8a75842",
+   "commit": "8a75842",
+   "published": "2026-12-14T10:09Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight 0563d28",
@@ -13,13 +20,6 @@
    "note": "New app icon (E, Sir Bramble with sprout): favicon + apple-touch",
    "commit": "50c36fb",
    "published": "2026-12-14T10:06Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 3ee8059",
-   "commit": "3ee8059",
-   "published": "2026-12-14T10:02Z"
   },
   {
    "slug": "merge",
