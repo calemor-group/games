@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 00e8140",
+   "commit": "00e8140",
+   "published": "2026-12-14T13:47Z"
+  },
+  {
    "slug": "garden",
    "title": "Seedling Lane",
    "note": "Refactor (no visible change) + Q19: unlock at the well or day 7, well 50 coins",
@@ -13,13 +20,6 @@
    "note": "Arrow tiles + pebble contrast (TG-082/083), support page",
    "commit": "6787bf0",
    "published": "2026-12-14T12:35Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build fa6b612",
-   "commit": "fa6b612",
-   "published": "2026-12-14T12:29Z"
   },
   {
    "slug": "merge",
