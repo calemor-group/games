@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 10840f9",
+   "commit": "10840f9",
+   "published": "2026-12-14T09:13Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "New app icon: siu mai chef",
@@ -13,13 +20,6 @@
    "note": "No hard-coded price",
    "commit": "df6801b",
    "published": "2026-12-14T08:23Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 442dde0",
-   "commit": "442dde0",
-   "published": "2026-12-14T08:20Z"
   },
   {
    "slug": "mirrors",
