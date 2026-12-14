@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Loading screen: new Dim Sum Street title (no old flower icon)",
+   "commit": "5cf3396",
+   "published": "2026-12-14T04:52Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build fb54943",
@@ -13,13 +20,6 @@
    "note": "Orbitlight 1ee39e9",
    "commit": "1ee39e9",
    "published": "2026-12-14T04:43Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Street strip polish: neon clear of sign, smaller stools, My street pill clear, short strips less crowded",
-   "commit": "0874c30",
-   "published": "2026-12-14T04:34Z"
   },
   {
    "slug": "tilt",
