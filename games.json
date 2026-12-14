@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "New app icon (rolling seed)",
+   "commit": "4cc9339",
+   "published": "2026-12-14T09:14Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 10840f9",
@@ -13,13 +20,6 @@
    "note": "New app icon: siu mai chef",
    "commit": "d5bf3f2",
    "published": "2026-12-14T09:09Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "No hard-coded price",
-   "commit": "df6801b",
-   "published": "2026-12-14T08:23Z"
   },
   {
    "slug": "mirrors",
