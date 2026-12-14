@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "Festival packs now have real pictures (Mid-Autumn, Lunar New Year: free on web via the shop)",
- "commit": "9678e19",
- "published": "2026-12-14T06:05Z"
+ "note": "Smoother board (static tile layer), shop coin icons + sign pictures, new lotus paste picture",
+ "commit": "45ad96c",
+ "published": "2026-12-14T06:12Z"
 }
