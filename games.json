@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "1.0 final candidate: Settings tidy + price signs",
+   "commit": "31ab070",
+   "published": "2026-12-14T19:46Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight 7137467",
@@ -13,13 +20,6 @@
    "note": "Font keeps currency signs for StoreKit prices; test guards them (QA Medium)",
    "commit": "393d5b5",
    "published": "2026-12-14T17:53Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "release/1.0: refactor + captioned store set (QA candidate)",
-   "commit": "be7fc23",
-   "published": "2026-12-14T15:54Z"
   },
   {
    "slug": "garden",
