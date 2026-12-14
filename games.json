@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Painted chapter gardens and felt UI kit; logo loading screen",
+   "commit": "0362f86",
+   "published": "2026-12-14T05:43Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 777f4ad",
@@ -20,13 +27,6 @@
    "note": "Board polish: deeper tiles, locked ground one cover, one stamp per locked patch",
    "commit": "894dedf",
    "published": "2026-12-14T05:30Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "QA store-look fixes: wide home scene + card, full-screen card dim, header pill, readable captions",
-   "commit": "01f2b3e",
-   "published": "2026-12-13T23:46Z"
   },
   {
    "slug": "garden",
