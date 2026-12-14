@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build fa6b612",
+   "commit": "fa6b612",
+   "published": "2026-12-14T12:29Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Colour-in hint wording (Q21 A)",
@@ -13,13 +20,6 @@
    "note": "Stone courtyard board (TG-081), code tidy-up, shot fix",
    "commit": "ac5c1f3",
    "published": "2026-12-14T12:09Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build bc71740",
-   "commit": "bc71740",
-   "published": "2026-12-14T11:54Z"
   },
   {
    "slug": "mirrors",
