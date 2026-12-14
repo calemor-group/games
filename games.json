@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build fb54943",
+   "commit": "fb54943",
+   "published": "2026-12-14T04:44Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight 1ee39e9",
@@ -20,13 +27,6 @@
    "note": "QA store-look fixes: wide home scene + card, full-screen card dim, header pill, readable captions",
    "commit": "01f2b3e",
    "published": "2026-12-13T23:46Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 292d3a2",
-   "commit": "292d3a2",
-   "published": "2026-12-13T22:42Z"
   },
   {
    "slug": "garden",
