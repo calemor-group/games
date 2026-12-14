@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "Moon nudge",
- "commit": "5ee0244",
- "published": "2026-12-14T06:28Z"
+ "note": "No hard-coded prices (StoreKit text only)",
+ "commit": "ef4d201",
+ "published": "2026-12-14T08:08Z"
 }

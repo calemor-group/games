@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "No hard-coded prices (StoreKit text only)",
+   "commit": "ef4d201",
+   "published": "2026-12-14T08:08Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 5e36b10",
@@ -27,13 +34,6 @@
    "note": "Orbitlight e4979e4",
    "commit": "e4979e4",
    "published": "2026-12-14T07:04Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Moon nudge",
-   "commit": "5ee0244",
-   "published": "2026-12-14T06:28Z"
   }
  ]
 }
