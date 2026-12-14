@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 5e36b10",
+   "commit": "5e36b10",
+   "published": "2026-12-14T07:18Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "Web favicon + apple-touch-icon",
@@ -20,13 +27,6 @@
    "note": "Orbitlight e4979e4",
    "commit": "e4979e4",
    "published": "2026-12-14T07:04Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 7265edf",
-   "commit": "7265edf",
-   "published": "2026-12-14T06:57Z"
   },
   {
    "slug": "merge",
