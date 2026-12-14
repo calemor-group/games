@@ -1,7 +1,7 @@
 {
  "slug": "tilt",
  "title": "Roly Pots",
- "note": "Arrow tiles + pebble contrast (TG-082/083), support page",
- "commit": "6787bf0",
- "published": "2026-12-14T12:35Z"
+ "note": "release/1.0: refactor + captioned store set (QA candidate)",
+ "commit": "be7fc23",
+ "published": "2026-12-14T15:54Z"
 }
