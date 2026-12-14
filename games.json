@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "No hard-coded price",
+   "commit": "df6801b",
+   "published": "2026-12-14T08:23Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 442dde0",
@@ -20,13 +27,6 @@
    "note": "No hard-coded prices (StoreKit text only)",
    "commit": "ef4d201",
    "published": "2026-12-14T08:08Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "Web favicon + apple-touch-icon",
-   "commit": "8166220",
-   "published": "2026-12-14T07:07Z"
   },
   {
    "slug": "garden",
