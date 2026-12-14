@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "Heavier sign strokes; 陳師傅涼茶",
- "commit": "dcaa71f",
- "published": "2026-12-14T09:38Z"
+ "note": "Code review: sunset street fix, dead helpers removed, named layout numbers, docs",
+ "commit": "9ef362c",
+ "published": "2026-12-14T09:43Z"
 }
