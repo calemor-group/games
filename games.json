@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "garden",
+   "title": "Seedling Lane",
+   "note": "Seedling Lane 3476aee: title logo splash, garden capped 4x4, calmer beds, decor strip, village scene",
+   "commit": "3476aee",
+   "published": "2026-12-14T06:09Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Festival packs now have real pictures (Mid-Autumn, Lunar New Year: free on web via the shop)",
@@ -27,13 +34,6 @@
    "note": "Painted chapter gardens and felt UI kit; logo loading screen",
    "commit": "0362f86",
    "published": "2026-12-14T05:43Z"
-  },
-  {
-   "slug": "garden",
-   "title": "Little Garden",
-   "note": "Market tiles + picture unlock card",
-   "commit": "484a30c",
-   "published": "2026-12-13T19:10Z"
   }
  ]
 }
