@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 3a97996",
+   "commit": "3a97996",
+   "published": "2026-12-14T08:09Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "No hard-coded prices (StoreKit text only)",
@@ -26,13 +33,6 @@
    "title": "Seedling Lane",
    "note": "Seedling Lane: favicon + touch icon, app renamed",
    "commit": "68ed381",
-   "published": "2026-12-14T07:04Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight e4979e4",
-   "commit": "e4979e4",
    "published": "2026-12-14T07:04Z"
   }
  ]
