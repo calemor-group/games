@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 5d4fe3c",
+   "commit": "5d4fe3c",
+   "published": "2026-12-14T05:30Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Board polish: deeper tiles, locked ground one cover, one stamp per locked patch",
@@ -13,13 +20,6 @@
    "note": "Orbitlight 5fa8762",
    "commit": "5fa8762",
    "published": "2026-12-14T05:29Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 49bdb7e",
-   "commit": "49bdb7e",
-   "published": "2026-12-14T05:00Z"
   },
   {
    "slug": "tilt",
