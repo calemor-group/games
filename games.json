@@ -8,6 +8,13 @@
    "published": "2026-12-14T06:05Z"
   },
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 51b7081",
+   "commit": "51b7081",
+   "published": "2026-12-14T06:05Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 14ffb1f",
@@ -20,13 +27,6 @@
    "note": "Painted chapter gardens and felt UI kit; logo loading screen",
    "commit": "0362f86",
    "published": "2026-12-14T05:43Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight b6550f5",
-   "commit": "b6550f5",
-   "published": "2026-12-14T05:34Z"
   },
   {
    "slug": "garden",
