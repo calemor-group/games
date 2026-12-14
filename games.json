@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Stone courtyard board (TG-081), code tidy-up, shot fix",
+   "commit": "ac5c1f3",
+   "published": "2026-12-14T12:09Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build bc71740",
@@ -27,13 +34,6 @@
    "note": "New app icon (E, Sir Bramble with sprout): favicon + apple-touch",
    "commit": "50c36fb",
    "published": "2026-12-14T10:06Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "New app icon (rolling seed)",
-   "commit": "4cc9339",
-   "published": "2026-12-14T09:14Z"
   }
  ]
 }
