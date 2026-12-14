@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Shop signs in a brush font",
+   "commit": "9025f71",
+   "published": "2026-12-14T09:37Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "New app icon (rolling seed)",
@@ -13,13 +20,6 @@
    "note": "build 10840f9",
    "commit": "10840f9",
    "published": "2026-12-14T09:13Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "New app icon: siu mai chef",
-   "commit": "d5bf3f2",
-   "published": "2026-12-14T09:09Z"
   },
   {
    "slug": "mirrors",
