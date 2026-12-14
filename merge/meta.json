@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "Tall phones: no empty band above the board (painting taller); crate lock seals instead of Lv tags; zh privacy wording",
- "commit": "e2f124b",
- "published": "2026-12-13T17:56Z"
+ "note": "Home street strip redone: no grey landmark sketches; props on one street line; next landmark = small postcard top-left (tap opens My street)",
+ "commit": "60701e6",
+ "published": "2026-12-14T04:30Z"
 }
