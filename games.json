@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "QA polish: subtitle pill, felt stars, felt board, real card boards",
+   "commit": "668a660",
+   "published": "2026-12-14T06:21Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Shop decorations (6, coins) + festival street decorations on My street",
@@ -27,13 +34,6 @@
    "note": "build 14ffb1f",
    "commit": "14ffb1f",
    "published": "2026-12-14T05:54Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "Painted chapter gardens and felt UI kit; logo loading screen",
-   "commit": "0362f86",
-   "published": "2026-12-14T05:43Z"
   }
  ]
 }
