@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Festival packs now have real pictures (Mid-Autumn, Lunar New Year: free on web via the shop)",
+   "commit": "9678e19",
+   "published": "2026-12-14T06:05Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 14ffb1f",
@@ -20,13 +27,6 @@
    "note": "Orbitlight b6550f5",
    "commit": "b6550f5",
    "published": "2026-12-14T05:34Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Board polish: deeper tiles, locked ground one cover, one stamp per locked patch",
-   "commit": "894dedf",
-   "published": "2026-12-14T05:30Z"
   },
   {
    "slug": "garden",
