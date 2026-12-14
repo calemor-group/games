@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 2291dd9",
+   "commit": "2291dd9",
+   "published": "2026-12-14T15:25Z"
+  },
+  {
    "slug": "garden",
    "title": "Seedling Lane",
    "note": "Menu > Erase all (two confirmations) wipes everything incl. iCloud",
    "commit": "c098ae5",
    "published": "2026-12-14T15:13Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight c12a6e9",
-   "commit": "c12a6e9",
-   "published": "2026-12-14T14:50Z"
   },
   {
    "slug": "match3-crumble",
