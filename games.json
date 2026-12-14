@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 0563d28",
+   "commit": "0563d28",
+   "published": "2026-12-14T10:08Z"
+  },
+  {
    "slug": "garden",
    "title": "Seedling Lane",
    "note": "New app icon (E, Sir Bramble with sprout): favicon + apple-touch",
    "commit": "50c36fb",
    "published": "2026-12-14T10:06Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight d33cce8",
-   "commit": "d33cce8",
-   "published": "2026-12-14T10:04Z"
   },
   {
    "slug": "match3-crumble",
