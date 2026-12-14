@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "Refactor (garden.gd split) + My street shows all 3 regions from level 1 (dimmed) — full QA pass before main",
- "commit": "e8a26e0",
- "published": "2026-12-14T15:29Z"
+ "note": "My street arrows 64x64 (QA Low)",
+ "commit": "8b4a5c6",
+ "published": "2026-12-14T16:07Z"
 }
