@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 777f4ad",
+   "commit": "777f4ad",
+   "published": "2026-12-14T05:35Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight b6550f5",
    "commit": "b6550f5",
    "published": "2026-12-14T05:34Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 5d4fe3c",
-   "commit": "5d4fe3c",
-   "published": "2026-12-14T05:30Z"
   },
   {
    "slug": "merge",
