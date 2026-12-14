@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 5fa8762",
+   "commit": "5fa8762",
+   "published": "2026-12-14T05:29Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Painted logo on the loading screen; new players start with 20 coins",
    "commit": "031f84b",
    "published": "2026-12-14T05:27Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight a8ea370",
-   "commit": "a8ea370",
-   "published": "2026-12-14T05:10Z"
   },
   {
    "slug": "match3-crumble",
