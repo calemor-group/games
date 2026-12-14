@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Little Satellites",
+   "note": "Little Satellites 4bd5d05",
+   "commit": "4bd5d05",
+   "published": "2026-12-14T04:21Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "QA store-look fixes: wide home scene + card, full-screen card dim, header pill, readable captions",
@@ -13,13 +20,6 @@
    "note": "build 292d3a2",
    "commit": "292d3a2",
    "published": "2026-12-13T22:42Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Little Satellites",
-   "note": "Little Satellites 4e020e0",
-   "commit": "4e020e0",
-   "published": "2026-12-13T22:07Z"
   },
   {
    "slug": "garden",
