@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
-   "note": "locked card wording (web unchanged: plain 11 級開放)",
-   "commit": "46981c1",
-   "published": "2026-12-14T17:50Z"
+   "note": "Font keeps currency signs for StoreKit prices; test guards them (QA Medium)",
+   "commit": "393d5b5",
+   "published": "2026-12-14T17:53Z"
   },
   {
    "slug": "mirrors",
