@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 97852a3",
+   "commit": "97852a3",
+   "published": "2026-12-14T05:49Z"
+  },
+  {
    "slug": "tilt",
    "title": "Roly Pots",
    "note": "Painted chapter gardens and felt UI kit; logo loading screen",
    "commit": "0362f86",
    "published": "2026-12-14T05:43Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 777f4ad",
-   "commit": "777f4ad",
-   "published": "2026-12-14T05:35Z"
   },
   {
    "slug": "mirrors",
