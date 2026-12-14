@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Board look P1: cha chaan teng tiles, teak frame, seal on locked tiles, enamel info bar",
+   "commit": "911cf7f",
+   "published": "2026-12-14T05:24Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight a8ea370",
@@ -13,13 +20,6 @@
    "note": "build 49bdb7e",
    "commit": "49bdb7e",
    "published": "2026-12-14T05:00Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Loading screen: new Dim Sum Street title (no old flower icon)",
-   "commit": "5cf3396",
-   "published": "2026-12-14T04:52Z"
   },
   {
    "slug": "tilt",
