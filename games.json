@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Refactor (garden.gd split) + My street shows all 3 regions from level 1 (dimmed) — full QA pass before main",
+   "commit": "e8a26e0",
+   "published": "2026-12-14T15:29Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight 2291dd9",
@@ -27,13 +34,6 @@
    "note": "Arrow tiles + pebble contrast (TG-082/083), support page",
    "commit": "6787bf0",
    "published": "2026-12-14T12:35Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Colour-in hint wording (Q21 A)",
-   "commit": "915a476",
-   "published": "2026-12-14T12:24Z"
   }
  ]
 }
