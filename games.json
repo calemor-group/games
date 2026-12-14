@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Crumble Cottage (match-3)",
+   "note": "build 8bc2d26",
+   "commit": "8bc2d26",
+   "published": "2026-12-14T11:09Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Smoother sign strokes; teapot clear of the sign",
    "commit": "aeb75b5",
    "published": "2026-12-14T10:54Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 0f7520e",
-   "commit": "0f7520e",
-   "published": "2026-12-14T10:19Z"
   },
   {
    "slug": "mirrors",
