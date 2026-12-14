@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Mud card shows the mud",
+   "commit": "3b8f0a8",
+   "published": "2026-12-14T06:42Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Moon nudge",
    "commit": "5ee0244",
    "published": "2026-12-14T06:28Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "QA polish: subtitle pill, felt stars, felt board, real card boards",
-   "commit": "668a660",
-   "published": "2026-12-14T06:21Z"
   },
   {
    "slug": "mirrors",
