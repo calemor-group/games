@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 7137467",
+   "commit": "7137467",
+   "published": "2026-12-14T18:00Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Font keeps currency signs for StoreKit prices; test guards them (QA Medium)",
    "commit": "393d5b5",
    "published": "2026-12-14T17:53Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight e99e371",
-   "commit": "e99e371",
-   "published": "2026-12-14T16:21Z"
   },
   {
    "slug": "tilt",
