@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight 3a292ff",
+   "commit": "3a292ff",
+   "published": "2026-12-14T04:33Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Home street strip redone: no grey landmark sketches; props on one street line; next landmark = small postcard top-left (tap opens My street)",
    "commit": "60701e6",
    "published": "2026-12-14T04:30Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Little Satellites",
-   "note": "Little Satellites 4bd5d05",
-   "commit": "4bd5d05",
-   "published": "2026-12-14T04:21Z"
   },
   {
    "slug": "tilt",
