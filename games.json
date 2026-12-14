@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "fix/pack-arrival: strip lanterns clear of the postcard",
+   "commit": "2ee75f0",
+   "published": "2026-12-14T22:20Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight 312a8a3",
    "commit": "312a8a3",
    "published": "2026-12-14T22:01Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "fix/pack-arrival b00cd2a: festival looks fixed (lantern crash), moon placement, card buttons",
-   "commit": "b00cd2a",
-   "published": "2026-12-14T22:00Z"
   },
   {
    "slug": "tilt",
