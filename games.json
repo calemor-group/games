@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
-   "note": "Board look P1: cha chaan teng tiles, teak frame, seal on locked tiles, enamel info bar",
-   "commit": "911cf7f",
-   "published": "2026-12-14T05:24Z"
+   "note": "Painted logo on the loading screen; new players start with 20 coins",
+   "commit": "031f84b",
+   "published": "2026-12-14T05:27Z"
   },
   {
    "slug": "mirrors",
