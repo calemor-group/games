@@ -1,7 +1,7 @@
 {
  "slug": "garden",
  "title": "Seedling Lane",
- "note": "Seedling Lane: favicon + touch icon, app renamed",
- "commit": "68ed381",
- "published": "2026-12-14T07:04Z"
+ "note": "Code tidy (no game change): tests moved out of the game file, dead code removed. Regression + smoothness recheck please.",
+ "commit": "6de7b1c",
+ "published": "2026-12-14T09:44Z"
 }

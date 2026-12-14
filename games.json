@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "garden",
+   "title": "Seedling Lane",
+   "note": "Code tidy (no game change): tests moved out of the game file, dead code removed. Regression + smoothness recheck please.",
+   "commit": "6de7b1c",
+   "published": "2026-12-14T09:44Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "Code review: sunset street fix, dead helpers removed, named layout numbers, docs",
@@ -27,13 +34,6 @@
    "note": "build 10840f9",
    "commit": "10840f9",
    "published": "2026-12-14T09:13Z"
-  },
-  {
-   "slug": "garden",
-   "title": "Seedling Lane",
-   "note": "Seedling Lane: favicon + touch icon, app renamed",
-   "commit": "68ed381",
-   "published": "2026-12-14T07:04Z"
   }
  ]
 }
