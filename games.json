@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "Board polish: deeper tiles, locked ground one cover, one stamp per locked patch",
+   "commit": "894dedf",
+   "published": "2026-12-14T05:30Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight 5fa8762",
    "commit": "5fa8762",
    "published": "2026-12-14T05:29Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "Painted logo on the loading screen; new players start with 20 coins",
-   "commit": "031f84b",
-   "published": "2026-12-14T05:27Z"
   },
   {
    "slug": "match3-crumble",
