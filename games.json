@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "tilt",
+   "title": "Roly Pots",
+   "note": "Mud card seed in mud; full-bleed app icon",
+   "commit": "4e42a47",
+   "published": "2026-12-14T07:01Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 7265edf",
    "commit": "7265edf",
    "published": "2026-12-14T06:57Z"
-  },
-  {
-   "slug": "tilt",
-   "title": "Roly Pots",
-   "note": "Mud card shows the mud",
-   "commit": "3b8f0a8",
-   "published": "2026-12-14T06:42Z"
   },
   {
    "slug": "merge",
