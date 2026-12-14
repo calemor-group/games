@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight b6550f5",
+   "commit": "b6550f5",
+   "published": "2026-12-14T05:34Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 5d4fe3c",
@@ -13,13 +20,6 @@
    "note": "Board polish: deeper tiles, locked ground one cover, one stamp per locked patch",
    "commit": "894dedf",
    "published": "2026-12-14T05:30Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 5fa8762",
-   "commit": "5fa8762",
-   "published": "2026-12-14T05:29Z"
   },
   {
    "slug": "tilt",
