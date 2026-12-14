@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight d33cce8",
+   "commit": "d33cce8",
+   "published": "2026-12-14T10:04Z"
+  },
+  {
    "slug": "match3-crumble",
    "title": "Crumble Cottage (match-3)",
    "note": "build 3ee8059",
@@ -20,13 +27,6 @@
    "note": "Code review: sunset street fix, dead helpers removed, named layout numbers, docs",
    "commit": "9ef362c",
    "published": "2026-12-14T09:43Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 4c2cbdd",
-   "commit": "4c2cbdd",
-   "published": "2026-12-14T09:42Z"
   },
   {
    "slug": "tilt",
