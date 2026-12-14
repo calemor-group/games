@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "garden",
+   "title": "Seedling Lane",
+   "note": "New app icon (E, Sir Bramble with sprout): favicon + apple-touch",
+   "commit": "50c36fb",
+   "published": "2026-12-14T10:06Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight d33cce8",
@@ -13,13 +20,6 @@
    "note": "build 3ee8059",
    "commit": "3ee8059",
    "published": "2026-12-14T10:02Z"
-  },
-  {
-   "slug": "garden",
-   "title": "Seedling Lane",
-   "note": "Code tidy (no game change): tests moved out of the game file, dead code removed. Regression + smoothness recheck please.",
-   "commit": "6de7b1c",
-   "published": "2026-12-14T09:44Z"
   },
   {
    "slug": "merge",
