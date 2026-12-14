@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
-   "note": "fix/pack-arrival: Simon S1-S5 (pack card, street settings, arrow sound, festival looks)",
-   "commit": "34c85e4",
-   "published": "2026-12-14T21:29Z"
+   "note": "fix/pack-arrival b00cd2a: festival looks fixed (lantern crash), moon placement, card buttons",
+   "commit": "b00cd2a",
+   "published": "2026-12-14T22:00Z"
   },
   {
    "slug": "tilt",
