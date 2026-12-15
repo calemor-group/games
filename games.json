@@ -3,9 +3,9 @@
   {
    "slug": "seedling-lane",
    "title": "Seedling Lane",
-   "note": "Moved from /garden/ (Simon): level bar, unlocked line, decor drag",
-   "commit": "04de779",
-   "published": "2026-12-15T16:08Z"
+   "note": "Support page added (support.html)",
+   "commit": "16989d1",
+   "published": "2026-12-15T16:14Z"
   },
   {
    "slug": "mirrors",
