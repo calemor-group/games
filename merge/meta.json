@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Passport Kitchen 護照廚房",
- "note": "fix/pk-qa1: QA first-pass fixes (board crates/padlocks/starter spread, old-save card, short names, passport route, locked toast), longer free part, Bangkok + Istanbul art and neighbours",
- "commit": "28a31ed",
- "published": "2026-12-15T20:12Z"
+ "note": "old-save card through real start, Memo",
+ "commit": "2ca0d08",
+ "published": "2026-12-15T21:52Z"
 }
