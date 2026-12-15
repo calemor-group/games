@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
-   "note": "feat/no-festivals-1.0: packs food only, no festival street looks (Simon)",
-   "commit": "3e16f6c",
-   "published": "2026-12-15T13:48Z"
+   "note": "main: food-only festival packs merged",
+   "commit": "b4cff4b",
+   "published": "2026-12-15T13:50Z"
   },
   {
    "slug": "mirrors",
