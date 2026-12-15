@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "fix/unlock-early-wording: padlock regions (Simon)",
+   "commit": "325ed5e",
+   "published": "2026-12-15T16:32Z"
+  },
+  {
    "slug": "seedling-lane",
    "title": "Seedling Lane",
    "note": "Privacy: Game Center section",
    "commit": "b0edd92",
    "published": "2026-12-15T16:28Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "fix/unlock-early-wording",
-   "commit": "54ab599",
-   "published": "2026-12-15T16:27Z"
   },
   {
    "slug": "mirrors",
