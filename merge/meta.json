@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Passport Kitchen 護照廚房",
- "note": "Passport Kitchen rebuild (feat/passport-kitchen): 6 cities, passport, World Tour card; Tokyo art; Bangkok-Rome are stand-ins",
- "commit": "e68afd4",
- "published": "2026-12-15T18:33Z"
+ "note": "fix/pk-qa1: QA first-pass fixes (board crates/padlocks/starter spread, old-save card, short names, passport route, locked toast), longer free part, Bangkok + Istanbul art and neighbours",
+ "commit": "28a31ed",
+ "published": "2026-12-15T20:12Z"
 }
