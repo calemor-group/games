@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "L3 + story timing fix",
- "commit": "4595920",
- "published": "2026-12-15T07:47Z"
+ "note": "main 514448e: L1 board tray + L2 shop grid + L3 icon cards merged; full pass before Simon's phone",
+ "commit": "514448e",
+ "published": "2026-12-15T09:12Z"
 }
