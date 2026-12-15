@@ -3,9 +3,9 @@
   {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
-   "note": "Store look L1+L2+L3 combined (test/store-look)",
-   "commit": "0c68bd1",
-   "published": "2026-12-15T06:39Z"
+   "note": "Store look L2+L3 fixes (test/store-look)",
+   "commit": "62af569",
+   "published": "2026-12-15T07:14Z"
   },
   {
    "slug": "mirrors",
