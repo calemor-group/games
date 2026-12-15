@@ -2,10 +2,10 @@
  "games": [
   {
    "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "fix/unlock-early-wording: padlock regions (Simon)",
-   "commit": "325ed5e",
-   "published": "2026-12-15T16:32Z"
+   "title": "Passport Kitchen 護照廚房",
+   "note": "Passport Kitchen rebuild (feat/passport-kitchen): 6 cities, passport, World Tour card; Tokyo art; Bangkok-Rome are stand-ins",
+   "commit": "e68afd4",
+   "published": "2026-12-15T18:33Z"
   },
   {
    "slug": "seedling-lane",
