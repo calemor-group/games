@@ -8,18 +8,18 @@
    "published": "2026-12-15T10:14Z"
   },
   {
+   "slug": "orbitlight",
+   "title": "Orbitlight (store pages)",
+   "note": "App Store privacy + support pages",
+   "commit": "99cdae8",
+   "published": "2026-12-15T10:14Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "main 514448e: L1 board tray + L2 shop grid + L3 icon cards merged; full pass before Simon's phone",
    "commit": "514448e",
    "published": "2026-12-15T09:12Z"
-  },
-  {
-   "slug": "orbitlight",
-   "title": "Orbitlight (store pages)",
-   "note": "App Store privacy + support pages",
-   "commit": "e0aa79f",
-   "published": "2026-12-15T08:17Z"
   },
   {
    "slug": "tilt",
