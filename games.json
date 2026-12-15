@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "merge",
+   "title": "Dim Sum Street 點心街",
+   "note": "fix/unlock-early-wording",
+   "commit": "22ace01",
+   "published": "2026-12-15T16:26Z"
+  },
+  {
    "slug": "seedling-lane",
    "title": "Seedling Lane",
    "note": "Support page wording",
@@ -20,13 +27,6 @@
    "note": "App Store privacy + support pages",
    "commit": "bb6762f",
    "published": "2026-12-15T15:31Z"
-  },
-  {
-   "slug": "merge",
-   "title": "Dim Sum Street 點心街",
-   "note": "main: pack card picture + store fix",
-   "commit": "beb542e",
-   "published": "2026-12-15T14:42Z"
   },
   {
    "slug": "tilt",
