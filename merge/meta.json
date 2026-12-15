@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "main: food-only festival packs merged",
- "commit": "b4cff4b",
- "published": "2026-12-15T13:50Z"
+ "note": "feat/pack-card-picture (on main + store fix)",
+ "commit": "6d399dd",
+ "published": "2026-12-15T14:05Z"
 }
