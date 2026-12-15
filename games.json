@@ -1,18 +1,18 @@
 {
  "games": [
   {
+   "slug": "mirrors",
+   "title": "Orbitlight",
+   "note": "Orbitlight e0aa79f",
+   "commit": "e0aa79f",
+   "published": "2026-12-15T08:17Z"
+  },
+  {
    "slug": "merge",
    "title": "Dim Sum Street 點心街",
    "note": "L3 + story timing fix",
    "commit": "4595920",
    "published": "2026-12-15T07:47Z"
-  },
-  {
-   "slug": "mirrors",
-   "title": "Orbitlight",
-   "note": "Orbitlight 3db799a",
-   "commit": "3db799a",
-   "published": "2026-12-15T06:13Z"
   },
   {
    "slug": "tilt",
