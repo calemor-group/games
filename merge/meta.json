@@ -1,7 +1,7 @@
 {
  "slug": "merge",
  "title": "Dim Sum Street 點心街",
- "note": "main 514448e: L1 board tray + L2 shop grid + L3 icon cards merged; full pass before Simon's phone",
- "commit": "514448e",
- "published": "2026-12-15T09:12Z"
+ "note": "feat/no-festivals-1.0: festival packs removed for 1.0 (Simon)",
+ "commit": "53ca1c7",
+ "published": "2026-12-15T13:31Z"
 }
