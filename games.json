@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "seedling-lane",
+   "title": "Seedling Lane",
+   "note": "Moved from /garden/ (Simon): level bar, unlocked line, decor drag",
+   "commit": "04de779",
+   "published": "2026-12-15T16:08Z"
+  },
+  {
    "slug": "mirrors",
    "title": "Orbitlight",
    "note": "Orbitlight bb6762f",
