@@ -1,6 +1,13 @@
 {
  "games": [
   {
+   "slug": "match3-crumble",
+   "title": "Bluebell Bay (match-3)",
+   "note": "build 705c761",
+   "commit": "705c761",
+   "published": "2026-12-18T07:13Z"
+  },
+  {
    "slug": "merge",
    "title": "Passport Kitchen 護照廚房",
    "note": "main 68cee8a: Passport Kitchen with QA fixes (QA PASS)",
@@ -34,13 +41,6 @@
    "note": "1.0 final candidate: Settings tidy + price signs",
    "commit": "31ab070",
    "published": "2026-12-14T19:46Z"
-  },
-  {
-   "slug": "match3-crumble",
-   "title": "Crumble Cottage (match-3)",
-   "note": "build 00e8140",
-   "commit": "00e8140",
-   "published": "2026-12-14T13:47Z"
   }
  ]
 }
